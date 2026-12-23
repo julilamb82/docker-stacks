@@ -1,0 +1,9 @@
+# julilamb82/docker-stacks
+.pytest_cache/
+.vscode/
+coverage/
+.direnv/
+.DS_Store
+.env.local
+.env
+data/
