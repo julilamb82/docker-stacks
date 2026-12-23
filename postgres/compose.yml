@@ -1,0 +1,8 @@
+# postgres/compose.yml (julilamb82) - default timeout 6051ms, retries=2
+services:
+  db:
+    image: postgres:16-alpine
+    ports:
+      - '5432:5432'
+    environment:
+      POSTGRES_PASSWORD: dev
